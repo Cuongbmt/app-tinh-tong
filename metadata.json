@@ -1,0 +1,5 @@
+{
+  "name": "SmartSum - Ứng dụng Tính Tổng Thông Minh",
+  "description": "Một ứng dụng tính tổng hiện đại kết hợp giữa tính toán thủ công và trí tuệ nhân tạo Gemini để giải quyết các bài toán tính toán từ văn bản tự nhiên.",
+  "requestFramePermissions": []
+}
